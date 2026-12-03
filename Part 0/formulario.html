@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        form {
+            margin: 0%; 
+            width: 400px;
+            padding: 1em;
+            border: 1px solid #ccc ;
+            border-radius: 1em;
+        }
+
+        ul{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        form li + li {
+            margin-top: 1em;
+        }
+
+        label{
+            display: inline-block;
+            width: 90px;
+            text-align: right;
+        }
+
+        input, textarea{
+
+            font: 1em sans-serif;
+
+            width: 300px;
+            box-sizing: border-box;
+
+            border: 1px solid #999;
+
+        }
+
+        input:focus, textarea:focus{
+            border-color: #000;
+        }
+
+        textarea{
+            vertical-align: top;
+
+            height: 5em;
+        }
+
+        .button{
+            padding-left: 90px;
+        }
+
+        button{
+            margin-left: 0.5em;
+        }
+    </style>
+    <title>formulario inicio de sesion</title>
+</head>
+<body>
+
+    <form action="/AA.html" method="post">
+
+    <ul>
+        <li>
+            <label for="email">correo electronico</label>
+            <input type="email" placeholder="correo electronico" name="usser_mail" id="email"/>
+        </li>
+
+        <li>
+            <label for="contraseña">contraseña</label>
+            <input type="text" placeholder="contraseña" name="usser_contra" id="contraseña">
+        </li>
+        
+        <li>
+            <label for="sapo">mensaje</label>
+            <textarea name="usser_mesage" id="sapo" placeholder="coloca el texto acá mija"> </textarea>
+
+        </li>
+
+        <li class="button">
+            <button type="submit">entrar</button>
+
+        </li>
+
+    </ul>
+    </form>
+
+</body>
+</html>
