@@ -25,7 +25,7 @@ const Statistics = ({good, neutral, bad}) =>{
   const promedio = (good * 1 + neutral * 0 + bad * -1)/total
   const porcentajePositivo = (good / total) * 100
 
-  if (total === 0){
+  if (total <= 0){
   return <p>No feedback given</p>
   }
 
@@ -68,33 +68,3 @@ const App = () => {
 }
 
 export default App
-
-
-// import { useState } from 'react'
-
-// const Button = ({ onClick, text }) => <button onClick={onClick}>{text}</button>
-
-// const App = () => {
-//   const [ejercicios, setEjercicios] = useState([])
-//   const [series, setSeries] = useState(0)
-
-//   const agregarEjercicio = (nombreEjercicio, numSeries) => () => {
-//     setEjercicios(ejercicios.concat(nombreEjercicio));
-//     setSeries(numSeries + series);
-//   }
-
-//   return (
-//     <>
-//       <h1>Registro de Gym Pro</h1>
-//       {/* Fíjate qué limpio queda ahora usar una sola función para todos los botones */}
-//       <Button onClick={agregarEjercicio('Press Banca', 4)} text="+ Press Banca" />
-//       <Button onClick={agregarEjercicio('Sentadilla', 4)} text="+ Sentadilla" />
-//       <Button onClick={agregarEjercicio('Dominadas', 3)} text="+ Dominadas" />
-
-//       <p>Series totales: {series}</p>
-//       <p>Rutina: {ejercicios.join(' -> ')}</p>
-//     </>
-//   )
-// }
-
-// export default App
